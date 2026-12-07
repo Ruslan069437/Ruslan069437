@@ -3,7 +3,7 @@
     <!-- <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="Banner-ru-light.svg">
     <source media="(max-width: 480px)" srcset="Banner-ru-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="Banner-ru-light.svg"> -->
-    <img src="Banner-ru-light.svg" width="100%" alt="Artur Shatravka — Full-cycle IT Specialist, Co-founder of TECHNOTRONIKA. Kaliningrad, UTC+3.">
+    <img src="Banner-ru-light.svg" width="100%" alt="Ahmedov Ruslan — Full-cycle IT Specialist, Co-founder of TECHNOTRONIKA. Kaliningrad, UTC+3.">
   </picture>
 </p>
 
