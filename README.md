@@ -19,9 +19,9 @@
 
 ### Контакты
 
-- **Telegram** — [@otlejal](https://t.me/rus_kupe) — отвечаю быстрее всего
-- **E-mail** — [otlejal@gmail.com](r52066523@gmail.com)
+- **Telegram** — [@rus_kupe](https://t.me/rus_kupe) — отвечаю быстрее всего
+- **E-mail** — [r52066523@gmail.com](r52066523@gmail.com)
 - **Портфолио** — [otlejal.github.io/portfolio](https://otlejal.github.io/portfolio/)
-- **GitHub** — [@otlejal](https://github.com/Ruslan069437)
+- **GitHub** — [@Ruslan069437](https://github.com/Ruslan069437)
 
 > Двуличность не порок, молчание не грех.
