@@ -11,9 +11,9 @@
   </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#8A2BE2"/>
-      <stop offset=".55" stop-color="#9966CC"/>
-      <stop offset="1" stop-color="#F4F8FD"/>
+      <stop offset="0" stop-color="#8A7F8E"/>
+      <stop offset=".55" stop-color="#E9F0FA"/>
+      <stop offset="1" stop-color="#8FBC8F"/>
     </linearGradient>
     <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#228B22" stop-opacity="0"/>
